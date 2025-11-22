@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yummy</title>
+    <link rel="icon" href="./images/logo.png">
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/all.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body class="bg-black">
+    
+<!-- navbar start -->
+
+<nav class=" navbar navbar-expand-lg bg-body-tertiary">
+      <div class="container-fluid flex-column h-100">
+        <a class="navbar-brand w-100 mx-auto" href="#"
+          ><img class="w-100" src="./images/logo.png" alt="logo"
+        /></a>
+        <button
+        id="toggle"
+          class="navbar-toggler my-auto fs-3 fw-bolder border-0 "
+          type="button"
+          data-bs-toggle="offcanvas"
+          data-bs-target="#staticBackdrop"
+          aria-controls="staticBackdrop"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <i class="fa-solid fa-globe d-block mb-2"></i>
+        <i class="fa-solid fa-share-nodes mb-2"></i>
+        </div>
+    </nav>
+<div class="offcanvas offcanvas-start bg-black" data-bs-backdrop="static" tabindex="-1" id="staticBackdrop" aria-labelledby="staticBackdropLabel">
+  <div class="offcanvas-header bg-black text-white">
+    <button id="closebtn" type="button" class="btn-close bg-white fs-3" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+  </div>
+  <div class="offcanvas-body bg-black text-white">
+    <div>
+          <ul class="navbar-nav flex-column">
+            <li class="nav-item">
+              <a class="nav-link active" href="./search.html">Search</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./category.html">Categories</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./Area.html">Area</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./Ingredients.html">Ingredients</a>
+            </li>
+             <li class="nav-item">
+              <a class="nav-link" href="./contact.html">Contact Us</a>
+            </li>
+          </ul>
+    </div>
+  </div>
+  <div class="d-flex bg-black text-white">
+            <i class="fa-brands fa-facebook ms-5"></i>
+            <i class="fa-brands fa-twitter"></i>
+            <i class="fa-solid fa-globe d-block text-white"></i>
+          </div>
+          <p class="bg-black text-white ms-5">Copyright Â© 2019 All Rights
+Reserved.</p>
+</div>
+
+<!-- navbar end -->
+
+<!-- search start -->
+<section id="secdet" class="mt-5">
+    <div class="container">
+        <div class="input-group d-flex gap-4 mb-3">
+  <input id="nameinput" type="text" class="form-control bg-black rounded-3 text-white" placeholder="Search By Name" aria-label="Username" aria-describedby="basic-addon1">
+  <input id="letterinput" type="text" class="form-control bg-black rounded-3 text-white" placeholder="Search By First Letter" aria-label="Username" aria-describedby="basic-addon1" maxlength="1">
+</div>
+        <div class="row" id="search_data">
+        
+        </div>
+    </div>
+</section>
+
+<!-- search end -->
+
+<section id="det" class="mt-5 ms-3 d-none">
+      <div class="container">
+        <div class="row" id="detrow">
+          
+        </div>
+      </div>
+    </section>
+
+
+
+
+
+
+
+
+    <script src="./js/bootstrap.min.js"></script>
+    <script src="./js/all.min.js"></script>
+    <script src="./js/search.js"></script>
+    <script src="./js/common.js"></script>
+</body>
+</html>
